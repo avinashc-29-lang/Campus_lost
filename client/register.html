@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create an account | Campus Lost &amp; Found Portal</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="auth-wrap">
+    <section class="panel auth-card">
+      <a class="brand" href="/index.html">
+        <span class="brand-mark">◎</span>
+        <span>Campus Lost &amp; Found<small>Sai University</small></span>
+      </a>
+      <h1 style="font-size:1.45rem">Create your account</h1>
+      <p>Use your university email so the finder can verify you quickly.</p>
+
+      <div id="form-alert"></div>
+
+      <form id="register-form" novalidate>
+        <div class="field" style="margin-bottom:.9rem">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required minlength="3" placeholder="Manoj Reddy">
+        </div>
+        <div class="field" style="margin-bottom:.9rem">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@saiuniversity.edu.in">
+        </div>
+        <div class="field" style="margin-bottom:.9rem">
+          <label for="studentId">Student ID (optional)</label>
+          <input type="text" id="studentId" name="studentId" placeholder="SAI2023CS1042">
+        </div>
+        <div class="field" style="margin-bottom:.9rem">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters, 1 number">
+          <span class="field-hint">Minimum 8 characters, including a letter and a number.</span>
+        </div>
+        <div class="field" style="margin-bottom:1.1rem">
+          <label for="confirm">Confirm password</label>
+          <input type="password" id="confirm" name="confirm" required minlength="8" autocomplete="new-password">
+        </div>
+        <button class="btn btn-primary" type="submit" id="submit-btn" style="width:100%">Create account</button>
+      </form>
+
+      <p class="auth-alt">Already registered? <a href="/login.html">Log in</a></p>
+    </section>
+  </main>
+
+  <script type="module" src="/js/register.js"></script>
+</body>
+</html>

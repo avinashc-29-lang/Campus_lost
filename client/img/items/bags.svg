@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Bags &amp; Wallets">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e6e9f5"/>
+      <stop offset="100%" stop-color="#3f4f8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="700" cy="90" r="150" fill="#ffffff" opacity="0.10"/>
+  <circle cx="90" cy="540" r="120" fill="#ffffff" opacity="0.08"/>
+  <rect x="250" y="150" width="300" height="300" rx="36" fill="#ffffff" opacity="0.94"/>
+  <g fill="none" stroke="#3f4f8a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 250a70 70 0 0 1 140 0v95a16 16 0 0 1-16 16H346a16 16 0 0 1-16-16z"/><path d="M362 250v-18a38 38 0 0 1 76 0v18"/><path d="M355 300h90"/>
+  </g>
+  <text x="400" y="530" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="600" fill="#ffffff" opacity="0.95">Bags &amp; Wallets</text>
+</svg>

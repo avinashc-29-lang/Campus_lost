@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My dashboard | Campus Lost &amp; Found Portal</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h1 style="font-size:1.7rem" id="greeting">My dashboard</h1>
+          <p id="subtitle">Your listings, your claims and the claims waiting for your review.</p>
+        </div>
+        <a class="btn btn-primary btn-sm" href="/report.html">+ Report an item</a>
+      </div>
+
+      <div class="stat-grid" id="stat-grid"></div>
+
+      <div class="panel" style="margin-top:1.2rem">
+        <div class="tabs" id="tabs">
+          <button class="tab active" data-tab="listings">My listings</button>
+          <button class="tab" data-tab="claims">My claims</button>
+          <button class="tab" data-tab="received">Claims received</button>
+        </div>
+        <div id="tab-panel"></div>
+      </div>
+
+      <div class="panel" id="charts-panel" style="margin-top:1.2rem">
+        <div class="panel-head"><h3>My listing activity</h3></div>
+        <div style="display:grid; gap:1.6rem; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr))">
+          <div><h4 style="font-size:.9rem">By status</h4><div id="chart-status"></div></div>
+          <div><h4 style="font-size:.9rem">By category</h4><div id="chart-category"></div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

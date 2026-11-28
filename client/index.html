@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Lost &amp; Found Portal | Sai University</title>
+  <meta name="description" content="Report, search and recover lost belongings on the Sai University campus.">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- ------------------------------ hero ------------------------------ -->
+    <section class="hero">
+      <div class="container">
+        <span class="hero-badge">Sai University · School of Computing and Data Science</span>
+        <h1>Lost something on campus? Let's get it back to you.</h1>
+        <p>
+          Report a lost or found item in under a minute, search every listing on campus and
+          track your claim until the item is back in your hands.
+        </p>
+        <div class="hero-stats" id="hero-stats">
+          <div class="hero-stat"><strong>—</strong><span>Total listings</span></div>
+          <div class="hero-stat"><strong>—</strong><span>Items returned</span></div>
+          <div class="hero-stat"><strong>—</strong><span>Categories</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------- search ----------------------------- -->
+    <div class="container">
+      <form class="search-panel" id="search-form" role="search">
+        <div class="field field-search">
+          <label for="q">Search listings</label>
+          <input type="search" id="q" name="q" placeholder="Laptop, ID card, water bottle…" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="type">Listing type</label>
+          <select id="type" name="type">
+            <option value="all">All listings</option>
+            <option value="lost">Lost items</option>
+            <option value="found">Found items</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category"><option value="all">All categories</option></select>
+        </div>
+        <div class="field">
+          <label for="location">Location</label>
+          <select id="location" name="location"><option value="all">All locations</option></select>
+        </div>
+        <div class="field field-submit">
+          <label for="sort">&nbsp;</label>
+          <div style="display:flex; gap:.5rem">
+            <select id="sort" name="sort" aria-label="Sort listings">
+              <option value="date_desc">Newest first</option>
+              <option value="date_asc">Oldest first</option>
+              <option value="title_asc">Title (A-Z)</option>
+            </select>
+            <button class="btn btn-primary" type="submit">Search</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- ----------------------------- results ---------------------------- -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Recently reported items</h2>
+            <p class="result-count" id="result-count">Loading listings…</p>
+          </div>
+          <div class="toolbar" style="margin:0">
+            <a class="btn btn-outline btn-sm" href="/index.html">Reset filters</a>
+            <a class="btn btn-primary btn-sm" href="/report.html">+ Report an item</a>
+          </div>
+        </div>
+
+        <div id="alert-slot"></div>
+        <div class="grid" id="items-grid"></div>
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Campus Lost &amp; Found Portal · Sai University</span>
+      <span>Web Technology and Internet Programming · Individual Project</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

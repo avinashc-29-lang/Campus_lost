@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report an item | Campus Lost &amp; Found Portal</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h1 style="font-size:1.7rem">Report a lost or found item</h1>
+          <p>Give as much detail as you can — a clear description is what gets items reunited.</p>
+        </div>
+        <a class="btn btn-outline btn-sm" href="/dashboard.html">My dashboard</a>
+      </div>
+
+      <div class="panel form-card">
+        <div id="form-alert"></div>
+
+        <form id="report-form" novalidate>
+          <div class="field" style="margin-bottom:1rem">
+            <label>What are you reporting?</label>
+            <div style="display:flex; gap:.6rem; flex-wrap:wrap">
+              <label class="btn btn-outline" style="gap:.4rem">
+                <input type="radio" name="type" value="lost" checked> I lost this item
+              </label>
+              <label class="btn btn-outline" style="gap:.4rem">
+                <input type="radio" name="type" value="found"> I found this item
+              </label>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field full">
+              <label for="title">Item name</label>
+              <input type="text" id="title" name="title" required minlength="3" maxlength="120"
+                     placeholder="e.g. Black Dell Inspiron laptop">
+            </div>
+
+            <div class="field">
+              <label for="category">Category</label>
+              <select id="category" name="category" required></select>
+            </div>
+
+            <div class="field">
+              <label for="location">Campus location</label>
+              <select id="location" name="location" required></select>
+            </div>
+
+            <div class="field">
+              <label for="date">Date lost / found</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+
+            <div class="field">
+              <label for="contact">Contact (optional)</label>
+              <input type="text" id="contact" name="contact" maxlength="120" placeholder="Phone or email for the finder">
+            </div>
+
+            <div class="field full">
+              <label for="description">Description</label>
+              <textarea id="description" name="description" required minlength="10" maxlength="2000"
+                        placeholder="Colour, brand, distinguishing marks, what was inside…"></textarea>
+              <span class="field-hint" id="desc-count">0 / 2000 characters</span>
+            </div>
+
+            <div class="field full">
+              <label for="image">Photo (optional, max 2 MB)</label>
+              <input type="file" id="image" name="image" accept="image/png,image/jpeg,image/webp,image/gif">
+              <span class="field-hint">A photo makes it much easier for the owner to recognise the item.</span>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:.6rem; margin-top:1.2rem; flex-wrap:wrap">
+            <button class="btn btn-primary" type="submit" id="submit-btn">Submit report</button>
+            <a class="btn btn-ghost" href="/index.html">Cancel</a>
+          </div>
+        </form>
+      </div>
+
+      <!-- duplicate-alert preview appears here -->
+      <div id="duplicate-slot" style="max-width:780px; margin:1.2rem auto 0"></div>
+    </div>
+  </main>
+
+  <script type="module" src="/js/report.js"></script>
+</body>
+</html>
